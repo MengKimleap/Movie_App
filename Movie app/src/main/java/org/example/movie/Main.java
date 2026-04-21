@@ -15,7 +15,7 @@ public class Main {
                     "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJjMzkyZjAxNzcxZmY0ZGZiN2IxNjZlMzc4YmM2MzRjNyIsIm5iZiI6MTc3Njc0MTU4NC41NDgsInN1YiI6IjY5ZTZlY2QwOTc2YWQ4YzA5NzAzZTcyYSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.Wwhtak5yCAV2e8knXOrymCGvg_7uUkh9e2bI6cr7lA4", // bearer
                     "en-US", // language
                     10000, // timeout
-                    20 // default page size
+                    20 // default page
             );
 
             TmdbClient client = new TmdbClient(
