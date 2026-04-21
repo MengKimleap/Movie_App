@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.movie.ui.PaginationStateTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-20T11:36:09.812Z" hostname="LAPTOP-PO7JCH6L" time="0.001">
+  <properties/>
+  <testcase name="navigatesWithinBoundaries()" classname="org.example.movie.ui.PaginationStateTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

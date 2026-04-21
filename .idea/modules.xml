@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Movie app.iml" filepath="$PROJECT_DIR$/Movie app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Movie_Java.iml" filepath="$PROJECT_DIR$/.idea/Movie_Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Movie_Test.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Movie_Test.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Movie_Test.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Movie_Test.test.iml" />
+    </modules>
+  </component>
+</project>
